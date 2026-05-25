@@ -1,0 +1,3 @@
+001|JAIRO    |jairo@uni    |83316770|0
+002|RONALD   |ronald@uni   |70575814|0
+003|DANIEL   |daniel@uni   |61032984|1
